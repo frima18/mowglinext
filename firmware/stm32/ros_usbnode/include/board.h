@@ -93,6 +93,15 @@ extern "C"
 #define BOARD_HAS_MASTER_USART 0
 #endif
 
+
+/////////////////////
+// Yardforce SA900 B //
+/////////////////////
+#if BOARD_YARDFORCE_SA900B
+#undef PANEL_TYPE
+#define PANEL_TYPE PANEL_TYPE_YARDFORCE_900_ECO
+#endif
+
 //#define I_DONT_NEED_MY_FINGERS              1      // disables EmergencyController() (no wheel lift, or tilt sensing and stopping the blade anymore)
 
 /// nominal max charge current is 1.0 Amp
